@@ -8,8 +8,15 @@
   },
   "iptal": [],
   "surum": {
-    "son": "0.1.0",
-    "notlar": "",
-    "paket": null
+    "son": "0.2.0",
+    "notlar": "Lisans sistemi eklendi: program aktivasyon koduyla çalışır.\nProgram yeni sürümleri kendiliğinden indirip kurar.",
+    "paket": {
+      "ad": "HFixOtomasyon-0.2.0.exe",
+      "boyut": 13578240,
+      "sha256": "12e30f09718f1a4959eee725677b6e45e83300ee090ebe1bf0b2fb7c751da2af",
+      "adresler": [
+        "https://github.com/saffetcelik/hfix-dagitim/releases/download/v0.2.0/HFixOtomasyon-0.2.0.exe"
+      ]
+    }
   }
 }
