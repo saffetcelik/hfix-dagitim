@@ -1,0 +1,15 @@
+{
+  "tur": "hfix-kayit",
+  "sunucular": [
+    "https://aktivasyon.saffetcelik.com.tr"
+  ],
+  "sunucu_anahtarlari": {
+    "s1": "2_-Baflc5m8OfEox1G31X_8eEs9aYxJz8PfUd5R6h8s"
+  },
+  "iptal": [],
+  "surum": {
+    "son": "0.1.0",
+    "notlar": "",
+    "paket": null
+  }
+}
